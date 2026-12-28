@@ -36,6 +36,16 @@ end entity sys_top_ext_mem_wrt_mealy_cu;
 architecture Structural of sys_top_ext_mem_wrt_mealy_cu is
 
     --------------------------------------------------
+    -- Enable switcher and reset OR gate signals
+    --------------------------------------------------
+
+    signal s_ew_active   : STD_LOGIC;
+    signal s_cu_enb      : STD_LOGIC;
+    signal s_cu_reset    : STD_LOGIC;
+    signal s_cu_nrst     : STD_LOGIC;
+
+
+    --------------------------------------------------
     -- Main control unit to datapath signals
     --------------------------------------------------
 
@@ -58,15 +68,33 @@ architecture Structural of sys_top_ext_mem_wrt_mealy_cu is
 begin
 
     --------------------------------------------------
+    -- Enable Switcher
+    -- Give external writes priority over the main CU.
+    -- ew_enbl stays high in WRITE until w_rst = '0',
+    -- so hold the interlock until RAM ownership is released.
+    --------------------------------------------------
+
+    s_ew_active <= wrt_enb or s_ew_enbl(0);
+    s_cu_enb    <= Enb and not s_ew_active;
+
+    --------------------------------------------------
+    -- Reset OR gate (active-high reset requests)
+    -- The CU's nrst port is active-low.
+    --------------------------------------------------
+
+    s_cu_reset <= (not nrst) or s_ew_active;
+    s_cu_nrst  <= not s_cu_reset;
+
+    --------------------------------------------------
     -- Main Mealy Control Unit
     --------------------------------------------------
 
     U_CU : entity work.mealy_control_unit
 
         port map (
-            nrst     => nrst,
+            nrst     => s_cu_nrst,
             Opcode   => Opcode,
-            Enb      => Enb,
+            Enb      => s_cu_enb,
             clk      => clk,
 
             Reg_enbl => s_reg_enbl,
