@@ -1,0 +1,11 @@
+[Inputs]
+clk
+rst
+ena
+=opcode[3:0]=
+[Outputs]
+reg_en
+=mux_sel[1:0]=
+=wea[0:0]=
+=alu_op[3:0]=
+[BiDir]

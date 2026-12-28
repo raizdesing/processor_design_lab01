@@ -1,0 +1,7 @@
+vhdl isim_temp "ipcore_dir/mbram_model.vhd"
+vhdl isim_temp "reg_buffer.vhd"
+vhdl isim_temp "nbit_ALU.vhd"
+vhdl isim_temp "mux4to1_3bit.vhd"
+vhdl isim_temp "mealy_control_unit.vhd"
+vhdl isim_temp "datapath_top.vhd"
+vhdl isim_temp "mealy_system_top_modle.vhd"

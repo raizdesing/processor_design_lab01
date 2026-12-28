@@ -1,0 +1,28 @@
+Command line:
+   mealy_system_top_modle_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  51562
+
+Mon Dec 07 14:45:37 2026
+
+
+ Elaboration Time: 0.046875 sec
+
+ Current Memory Usage: 5151.03 Meg
+
+ Total Signals          : 287
+ Total Nets             : 474
+ Total Signal Drivers   : 83
+ Total Blocks           : 24
+ Total Primitive Blocks : 15
+ Total Processes        : 50
+ Total Traceable Variables  : 233
+ Total Scalar Nets and Variables : 1945
+
+ Total Simulation Time: 0.25 sec
+
+ Current Memory Usage: 4679.17 Meg
+
+Mon Dec 07 15:02:34 2026
+

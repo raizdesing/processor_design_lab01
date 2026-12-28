@@ -1,0 +1,28 @@
+Command line:
+   tb_mealy_control_unit_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50379
+
+Mon Dec 07 12:43:42 2026
+
+
+ Elaboration Time: 0.03125 sec
+
+ Current Memory Usage: 5151.36 Meg
+
+ Total Signals          : 21
+ Total Nets             : 20
+ Total Signal Drivers   : 13
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 6
+ Total Traceable Variables  : 9
+ Total Scalar Nets and Variables : 381
+
+ Total Simulation Time: 0.421875 sec
+
+ Current Memory Usage: 4679.5 Meg
+
+Mon Dec 07 12:51:04 2026
+

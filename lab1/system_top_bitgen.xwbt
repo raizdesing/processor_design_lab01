@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=F:\Donot Delete\Raiz\lab1_activity_final\lab1\system_top.ncd
+OUTFILE=F:\Donot Delete\Raiz\lab1_activity_final\lab1\system_top.bit
+FAMILY=Spartan6
+PART=xc6slx45-3fgg484
+WORKINGDIR=F:\Donot Delete\Raiz\lab1_activity_final\lab1
+LICENSE=WebPack
+USER_INFO=__0_0_0

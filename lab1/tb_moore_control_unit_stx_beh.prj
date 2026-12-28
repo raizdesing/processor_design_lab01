@@ -1,0 +1,2 @@
+vhdl isim_temp "moore_control_unit.vhd"
+vhdl isim_temp "tb_moore_control_unit.vhd"

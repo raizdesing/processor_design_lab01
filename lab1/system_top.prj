@@ -1,0 +1,7 @@
+vhdl work "ipcore_dir/mbram_model.vhd"
+vhdl work "reg_buffer.vhd"
+vhdl work "nbit_ALU.vhd"
+vhdl work "mux4to1_3bit.vhd"
+vhdl work "datapath_top.vhd"
+vhdl work "control_unit.vhd"
+vhdl work "system_top.vhd"

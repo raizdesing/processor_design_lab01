@@ -1,0 +1,17 @@
+[Inputs]
+clk
+reg_en
+reg_clr
+=Addr1[2:0]=
+=Addr2[2:0]=
+=Addr3[2:0]=
+=mux_sel[1:0]=
+=wea[0:0]=
+=opcode[3:0]=
+[Outputs]
+flag_zero
+flag_sign
+flag_carry
+flag_ovf
+=Dout[7:0]=
+[BiDir]

@@ -1,0 +1,2 @@
+vhdl isim_temp "mealy_control_unit.vhd"
+vhdl isim_temp "tb_mealy_control_unit.vhd"

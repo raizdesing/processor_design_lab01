@@ -1,0 +1,24 @@
+xst -intstyle ise -ifn "F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.xst" -ofn "F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -i -p xc6slx45-fgg484-3 "system_top.ngc" system_top.ngd  
+map -intstyle ise -p xc6slx45-fgg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o system_top_map.ncd system_top.ngd system_top.pcf 
+par -w -intstyle ise -ol high -mt off system_top_map.ncd system_top.ncd system_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml system_top.twx system_top.ncd -o system_top.twr system_top.pcf 
+vhdtdtfi -lib work reg_buffer.vhd -lib work nbit_ALU.vhd -lib work mux4to1_3bit.vhd -lib work datapath_top.vhd -lib work control_unit.vhd -lib work system_top.vhd -prj lab1 -o system_top.spl -module system_top -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 system_top.spl {F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.sym} 
+xst -intstyle ise -ifn "F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.xst" -ofn "F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.syr" 
+xst -intstyle ise -ifn "F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.xst" -ofn "F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc system_top.ucf -p xc6slx45-fgg484-3 "system_top.ngc" system_top.ngd  
+map -intstyle ise -p xc6slx45-fgg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o system_top_map.ncd system_top.ngd system_top.pcf 
+par -w -intstyle ise -ol high -mt off system_top_map.ncd system_top.ncd system_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml system_top.twx system_top.ncd -o system_top.twr system_top.pcf -ucf system_top.ucf 
+bitgen -intstyle ise -f system_top.ut system_top.ncd 
+netgen -intstyle ise -ar Structure -tm system_top -w -dir netgen/synthesis -ofmt vhdl -sim system_top.ngc system_top_synthesis.vhd 
+bitgen -intstyle ise -f system_top.ut system_top.ncd 
+vhdtdtfi -lib work reg_buffer.vhd -lib work nbit_ALU.vhd -lib work mux4to1_3bit.vhd -lib work datapath_top.vhd -lib work control_unit.vhd -lib work system_top.vhd -prj lab1 -o system_top.spl -module system_top -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 system_top.spl {F:/Donot Delete/Raiz/lab1_activity_final/lab1/system_top.sym} 
+netgen -intstyle ise -ar Structure -tm system_top -w -dir netgen/synthesis -ofmt vhdl -sim system_top.ngc system_top_synthesis.vhd 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc system_top.ucf -p xc6slx45-fgg484-3 "system_top.ngc" system_top.ngd  
+map -intstyle ise -p xc6slx45-fgg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o system_top_map.ncd system_top.ngd system_top.pcf 
+par -w -intstyle ise -ol high -mt off system_top_map.ncd system_top.ncd system_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml system_top.twx system_top.ncd -o system_top.twr system_top.pcf -ucf system_top.ucf 
+bitgen -intstyle ise -f system_top.ut system_top.ncd 

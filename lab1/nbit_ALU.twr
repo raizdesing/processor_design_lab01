@@ -1,0 +1,255 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+I:\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\trce.exe -intstyle ise -v 3 -s 3
+-n 3 -fastpaths -xml nbit_ALU.twx nbit_ALU.ncd -o nbit_ALU.twr nbit_ALU.pcf
+
+Design file:              nbit_ALU.ncd
+Physical constraint file: nbit_ALU.pcf
+Device,package,speed:     xc6slx45,fgg484,C,-3 (PRODUCTION 1.23 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+A<0>           |ALU_out<0>     |   10.418|
+A<0>           |ALU_out<1>     |   10.795|
+A<0>           |ALU_out<2>     |   10.807|
+A<0>           |ALU_out<3>     |    9.651|
+A<0>           |ALU_out<4>     |    9.861|
+A<0>           |ALU_out<5>     |    9.939|
+A<0>           |ALU_out<6>     |    9.618|
+A<0>           |ALU_out<7>     |   10.448|
+A<0>           |flag_carry     |   10.668|
+A<0>           |flag_ovf       |   10.056|
+A<0>           |flag_sign      |   10.396|
+A<0>           |flag_zero      |   11.811|
+A<1>           |ALU_out<0>     |    9.913|
+A<1>           |ALU_out<1>     |   10.354|
+A<1>           |ALU_out<2>     |   10.411|
+A<1>           |ALU_out<3>     |    9.261|
+A<1>           |ALU_out<4>     |    9.464|
+A<1>           |ALU_out<5>     |    9.542|
+A<1>           |ALU_out<6>     |    9.221|
+A<1>           |ALU_out<7>     |   10.051|
+A<1>           |flag_carry     |   10.271|
+A<1>           |flag_ovf       |    9.659|
+A<1>           |flag_sign      |    9.999|
+A<1>           |flag_zero      |   11.370|
+A<2>           |ALU_out<0>     |    9.922|
+A<2>           |ALU_out<1>     |    7.827|
+A<2>           |ALU_out<2>     |   10.275|
+A<2>           |ALU_out<3>     |    9.121|
+A<2>           |ALU_out<4>     |    9.370|
+A<2>           |ALU_out<5>     |    9.448|
+A<2>           |ALU_out<6>     |    9.127|
+A<2>           |ALU_out<7>     |    9.957|
+A<2>           |flag_carry     |   10.177|
+A<2>           |flag_ovf       |    9.565|
+A<2>           |flag_sign      |    9.905|
+A<2>           |flag_zero      |   11.023|
+A<3>           |ALU_out<0>     |    9.650|
+A<3>           |ALU_out<2>     |    8.202|
+A<3>           |ALU_out<3>     |    8.860|
+A<3>           |ALU_out<4>     |    9.111|
+A<3>           |ALU_out<5>     |    9.189|
+A<3>           |ALU_out<6>     |    8.868|
+A<3>           |ALU_out<7>     |    9.698|
+A<3>           |flag_carry     |    9.918|
+A<3>           |flag_ovf       |    9.306|
+A<3>           |flag_sign      |    9.646|
+A<3>           |flag_zero      |   10.764|
+A<4>           |ALU_out<0>     |    9.118|
+A<4>           |ALU_out<3>     |    7.812|
+A<4>           |ALU_out<4>     |    9.074|
+A<4>           |ALU_out<5>     |    9.124|
+A<4>           |ALU_out<6>     |    8.892|
+A<4>           |ALU_out<7>     |    9.739|
+A<4>           |flag_carry     |   10.000|
+A<4>           |flag_ovf       |    9.347|
+A<4>           |flag_sign      |    9.687|
+A<4>           |flag_zero      |   10.788|
+A<5>           |ALU_out<0>     |    9.222|
+A<5>           |ALU_out<4>     |    7.481|
+A<5>           |ALU_out<5>     |    8.672|
+A<5>           |ALU_out<6>     |    8.376|
+A<5>           |ALU_out<7>     |    9.189|
+A<5>           |flag_carry     |    9.443|
+A<5>           |flag_ovf       |    8.797|
+A<5>           |flag_sign      |    9.137|
+A<5>           |flag_zero      |   10.272|
+A<6>           |ALU_out<0>     |    9.077|
+A<6>           |ALU_out<5>     |    7.530|
+A<6>           |ALU_out<6>     |    8.716|
+A<6>           |ALU_out<7>     |    9.301|
+A<6>           |flag_carry     |    9.601|
+A<6>           |flag_ovf       |    8.909|
+A<6>           |flag_sign      |    9.249|
+A<6>           |flag_zero      |   10.612|
+A<7>           |ALU_out<0>     |    8.657|
+A<7>           |ALU_out<6>     |    8.085|
+A<7>           |ALU_out<7>     |    9.301|
+A<7>           |flag_carry     |    9.603|
+A<7>           |flag_ovf       |    8.909|
+A<7>           |flag_sign      |    9.249|
+A<7>           |flag_zero      |    9.981|
+B<0>           |ALU_out<0>     |    9.546|
+B<0>           |ALU_out<1>     |    9.923|
+B<0>           |ALU_out<2>     |    9.935|
+B<0>           |ALU_out<3>     |    8.779|
+B<0>           |ALU_out<4>     |    8.989|
+B<0>           |ALU_out<5>     |    9.067|
+B<0>           |ALU_out<6>     |    8.746|
+B<0>           |ALU_out<7>     |    9.576|
+B<0>           |flag_carry     |    9.796|
+B<0>           |flag_ovf       |    9.184|
+B<0>           |flag_sign      |    9.524|
+B<0>           |flag_zero      |   10.939|
+B<1>           |ALU_out<0>     |    9.730|
+B<1>           |ALU_out<1>     |   10.071|
+B<1>           |ALU_out<2>     |   10.128|
+B<1>           |ALU_out<3>     |    8.978|
+B<1>           |ALU_out<4>     |    9.181|
+B<1>           |ALU_out<5>     |    9.259|
+B<1>           |ALU_out<6>     |    8.938|
+B<1>           |ALU_out<7>     |    9.768|
+B<1>           |flag_carry     |    9.988|
+B<1>           |flag_ovf       |    9.376|
+B<1>           |flag_sign      |    9.716|
+B<1>           |flag_zero      |   11.087|
+B<2>           |ALU_out<0>     |    9.637|
+B<2>           |ALU_out<2>     |    9.728|
+B<2>           |ALU_out<3>     |    8.574|
+B<2>           |ALU_out<4>     |    8.823|
+B<2>           |ALU_out<5>     |    8.901|
+B<2>           |ALU_out<6>     |    8.580|
+B<2>           |ALU_out<7>     |    9.410|
+B<2>           |flag_carry     |    9.630|
+B<2>           |flag_ovf       |    9.018|
+B<2>           |flag_sign      |    9.358|
+B<2>           |flag_zero      |   10.476|
+B<3>           |ALU_out<0>     |    9.433|
+B<3>           |ALU_out<3>     |    8.329|
+B<3>           |ALU_out<4>     |    8.580|
+B<3>           |ALU_out<5>     |    8.658|
+B<3>           |ALU_out<6>     |    8.337|
+B<3>           |ALU_out<7>     |    9.167|
+B<3>           |flag_carry     |    9.387|
+B<3>           |flag_ovf       |    8.775|
+B<3>           |flag_sign      |    9.115|
+B<3>           |flag_zero      |   10.261|
+B<4>           |ALU_out<0>     |    8.949|
+B<4>           |ALU_out<4>     |    8.646|
+B<4>           |ALU_out<5>     |    8.696|
+B<4>           |ALU_out<6>     |    8.464|
+B<4>           |ALU_out<7>     |    9.311|
+B<4>           |flag_carry     |    9.572|
+B<4>           |flag_ovf       |    8.919|
+B<4>           |flag_sign      |    9.259|
+B<4>           |flag_zero      |   10.360|
+B<5>           |ALU_out<0>     |    8.705|
+B<5>           |ALU_out<5>     |    8.811|
+B<5>           |ALU_out<6>     |    8.515|
+B<5>           |ALU_out<7>     |    9.095|
+B<5>           |flag_carry     |    9.162|
+B<5>           |flag_ovf       |    8.516|
+B<5>           |flag_sign      |    9.043|
+B<5>           |flag_zero      |   10.411|
+B<6>           |ALU_out<0>     |    8.959|
+B<6>           |ALU_out<6>     |    8.484|
+B<6>           |ALU_out<7>     |    9.136|
+B<6>           |flag_carry     |    9.436|
+B<6>           |flag_ovf       |    8.744|
+B<6>           |flag_sign      |    9.084|
+B<6>           |flag_zero      |   10.380|
+B<7>           |ALU_out<0>     |    8.688|
+B<7>           |ALU_out<7>     |    9.242|
+B<7>           |flag_carry     |    9.544|
+B<7>           |flag_ovf       |    8.850|
+B<7>           |flag_sign      |    9.190|
+B<7>           |flag_zero      |    9.817|
+op<0>          |ALU_out<0>     |    8.732|
+op<0>          |ALU_out<1>     |    8.829|
+op<0>          |ALU_out<2>     |    9.176|
+op<0>          |ALU_out<3>     |    8.470|
+op<0>          |ALU_out<4>     |    7.827|
+op<0>          |ALU_out<5>     |    7.997|
+op<0>          |ALU_out<6>     |    8.008|
+op<0>          |ALU_out<7>     |    7.663|
+op<0>          |flag_carry     |    8.569|
+op<0>          |flag_ovf       |    7.165|
+op<0>          |flag_sign      |    7.611|
+op<0>          |flag_zero      |    9.904|
+op<1>          |ALU_out<0>     |    8.166|
+op<1>          |ALU_out<1>     |    8.471|
+op<1>          |ALU_out<2>     |    8.932|
+op<1>          |ALU_out<3>     |    7.914|
+op<1>          |ALU_out<4>     |    7.439|
+op<1>          |ALU_out<5>     |    7.549|
+op<1>          |ALU_out<6>     |    7.344|
+op<1>          |ALU_out<7>     |    7.321|
+op<1>          |flag_carry     |    8.248|
+op<1>          |flag_ovf       |    7.232|
+op<1>          |flag_sign      |    7.269|
+op<1>          |flag_zero      |    9.639|
+op<2>          |ALU_out<0>     |    7.862|
+op<2>          |ALU_out<1>     |    8.216|
+op<2>          |ALU_out<2>     |    7.808|
+op<2>          |ALU_out<3>     |    7.090|
+op<2>          |ALU_out<4>     |    6.984|
+op<2>          |ALU_out<5>     |    7.321|
+op<2>          |ALU_out<6>     |    7.892|
+op<2>          |ALU_out<7>     |    7.379|
+op<2>          |flag_carry     |    7.437|
+op<2>          |flag_ovf       |    8.058|
+op<2>          |flag_sign      |    7.327|
+op<2>          |flag_zero      |    9.788|
+op<3>          |ALU_out<0>     |    6.205|
+op<3>          |ALU_out<1>     |    8.554|
+op<3>          |ALU_out<2>     |    8.778|
+op<3>          |ALU_out<3>     |    7.070|
+op<3>          |ALU_out<4>     |    6.669|
+op<3>          |ALU_out<5>     |    7.908|
+op<3>          |ALU_out<6>     |    7.540|
+op<3>          |ALU_out<7>     |    7.308|
+op<3>          |flag_carry     |    6.818|
+op<3>          |flag_ovf       |    7.439|
+op<3>          |flag_sign      |    7.256|
+op<3>          |flag_zero      |    9.570|
+---------------+---------------+---------+
+
+
+Analysis completed Fri Nov 13 00:04:30 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 4598 MB
+
+
+

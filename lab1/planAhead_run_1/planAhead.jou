@@ -1,0 +1,139 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7
+# Build 321239 by xbuild on Fri Sep 27 19:31:35 MDT 2013
+# Start of session at: Fri Nov 13 13:51:47 2026
+# Process ID: 19468
+# Log file: F:/Donot Delete/Raiz/lab1_activity_final/lab1/planAhead_run_1/planAhead.log
+# Journal file: F:/Donot Delete/Raiz/lab1_activity_final/lab1/planAhead_run_1/planAhead.jou
+#-----------------------------------------------------------
+start_gui
+source {F:/Donot Delete/Raiz/lab1_activity_final/lab1/pa.fromNetlist.tcl}
+set_property package_pin "" [get_ports [list  {Addr1[2]}]]
+set_property package_pin "" [get_ports [list  {Addr1[1]}]]
+set_property package_pin "" [get_ports [list  {Addr1[0]}]]
+startgroup
+set_property package_pin P8 [get_ports {Addr1[2]}]
+endgroup
+startgroup
+set_property package_pin P5 [get_ports {Addr1[1]}]
+endgroup
+startgroup
+set_property package_pin P6 [get_ports {Addr1[0]}]
+endgroup
+startgroup
+set_property package_pin R4 [get_ports {Addr2[2]}]
+endgroup
+startgroup
+set_property package_pin P4 [get_ports {Addr2[1]}]
+endgroup
+startgroup
+set_property package_pin V3 [get_ports {Addr2[0]}]
+endgroup
+startgroup
+set_property package_pin F5 [get_ports {Addr3[2]}]
+endgroup
+startgroup
+set_property package_pin G4 [get_ports {Addr3[1]}]
+endgroup
+startgroup
+set_property package_pin G6 [get_ports {Addr3[0]}]
+endgroup
+startgroup
+set_property package_pin D3 [get_ports {opcode[3]}]
+endgroup
+startgroup
+set_property package_pin C4 [get_ports {opcode[2]}]
+endgroup
+startgroup
+set_property package_pin F7 [get_ports {opcode[1]}]
+endgroup
+set_property package_pin "" [get_ports [list  {opcode[3]}]]
+set_property package_pin "" [get_ports [list  {opcode[2]}]]
+set_property package_pin "" [get_ports [list  {opcode[1]}]]
+startgroup
+set_property package_pin F7 [get_ports {Addr3[0]}]
+endgroup
+startgroup
+set_property package_pin C4 [get_ports {Addr3[1]}]
+endgroup
+startgroup
+set_property package_pin D3 [get_ports {Addr3[2]}]
+endgroup
+startgroup
+set_property package_pin F7 [get_ports {Addr3[0]}]
+endgroup
+startgroup
+set_property package_pin E5 [get_ports {opcode[3]}]
+endgroup
+startgroup
+set_property package_pin F5 [get_ports {opcode[2]}]
+endgroup
+startgroup
+set_property package_pin G4 [get_ports {opcode[1]}]
+endgroup
+startgroup
+set_property package_pin G6 [get_ports {opcode[0]}]
+endgroup
+startgroup
+set_property package_pin AA4 [get_ports {Dout[7]}]
+endgroup
+startgroup
+set_property package_pin AB3 [get_ports {Dout[6]}]
+endgroup
+startgroup
+set_property package_pin W1 [get_ports {Dout[5]}]
+endgroup
+startgroup
+set_property package_pin AB4 [get_ports {Dout[4]}]
+endgroup
+startgroup
+set_property package_pin Y3 [get_ports {Dout[3]}]
+endgroup
+startgroup
+set_property package_pin Y1 [get_ports {Dout[2]}]
+endgroup
+startgroup
+set_property package_pin Y4 [get_ports {Dout[1]}]
+endgroup
+startgroup
+set_property package_pin W3 [get_ports {Dout[0]}]
+endgroup
+startgroup
+set_property package_pin D11 [get_ports clk]
+endgroup
+set_property package_pin "" [get_ports [list  ena]]
+startgroup
+set_property package_pin E6 [get_ports ena]
+endgroup
+set_property package_pin "" [get_ports [list  flag_carry]]
+startgroup
+set_property package_pin D5 [get_ports rst]
+endgroup
+startgroup
+set_property package_pin U8 [get_ports flag_carry]
+endgroup
+startgroup
+set_property package_pin T8 [get_ports flag_ovf]
+endgroup
+startgroup
+set_property package_pin W4 [get_ports flag_sign]
+endgroup
+startgroup
+set_property package_pin U6 [get_ports flag_zero]
+endgroup
+save_constraints
+set_property iostandard LVCMOS25 [get_ports [list clk]]
+set_property iostandard LVCMOS33 [get_ports [list clk]]
+set_property iostandard LVCMOS25 [get_ports [list {opcode[2]}]]
+set_property iostandard LVCMOS18 [get_ports [list {Addr1[2]} {Addr1[1]} {Addr1[0]}]]
+set_property iostandard LVCMOS18 [get_ports [list {Addr2[2]} {Addr2[1]} {Addr2[0]}]]
+set_property iostandard LVCMOS18 [get_ports [list {Addr3[2]} {Addr3[1]} {Addr3[0]}]]
+set_property iostandard LVCMOS18 [get_ports [list {Dout[7]} {Dout[6]} {Dout[5]} {Dout[4]} {Dout[3]} {Dout[2]} {Dout[1]} {Dout[0]}]]
+set_property iostandard LVCMOS18 [get_ports [list {opcode[3]} {opcode[2]} {opcode[1]} {opcode[0]}]]
+set_property iostandard LVCMOS18 [get_ports [list ena]]
+set_property iostandard LVCMOS18 [get_ports [list flag_carry]]
+set_property iostandard LVCMOS18 [get_ports [list flag_ovf]]
+set_property iostandard LVCMOS18 [get_ports [list flag_sign]]
+set_property iostandard LVCMOS18 [get_ports [list flag_zero]]
+set_property iostandard LVCMOS18 [get_ports [list rst]]
+save_constraints

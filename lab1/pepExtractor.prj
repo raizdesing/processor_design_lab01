@@ -1,0 +1,7 @@
+work	"datapath_top.vhd"
+work	"ipcore_dir/mbram_model.vhd"
+work	"moore_control_unit.vhd"
+work	"moore_system_top_modle.vhd"
+work	"mux4to1_3bit.vhd"
+work	"nbit_ALU.vhd"
+work	"reg_buffer.vhd"

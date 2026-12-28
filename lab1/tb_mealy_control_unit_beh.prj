@@ -1,0 +1,2 @@
+vhdl work "mealy_control_unit.vhd"
+vhdl work "tb_mealy_control_unit.vhd"

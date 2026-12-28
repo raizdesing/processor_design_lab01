@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/tb_mealy_system_top_modle_isim_beh.exe" -prj "I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/tb_mealy_system_top_modle_beh.prj" "work.tb_mealy_system_top_modle" 

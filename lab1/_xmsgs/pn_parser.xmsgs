@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated   -->
+<!--     by the Xilinx ISE software.  Any direct editing or        -->
+<!--     changes made to this file may result in unpredictable     -->
+<!--     behavior or data corruption.  It is strongly advised that -->
+<!--     users do not edit the contents of this file.              -->
+<!--                                                               -->
+<!-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.    -->
+
+<messages>
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/External_Write.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/Mux1.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/Mux2.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/Mux8.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/datapath_mem_write_external.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/datapath_top.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/mealy_control_unit.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/mealy_system_top_modle.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/moore_control_unit.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/moore_system_top_modle.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/mux4to1_3bit.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/nbit_ALU.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/reg_buffer.vhd&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;I:/Raiz/Desktop/Processor_Pre_Lab/lrp/lab1/sys_top_ext_mem_wrt_mealy_cu.vhd&quot; into library work</arg>
+</msg>
+
+</messages>
+

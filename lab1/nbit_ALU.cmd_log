@@ -1,0 +1,10 @@
+xst -intstyle ise -ifn "I:/Raiz/Desktop/Processor Pre Lab/lab1 aCTIVITY FINAL/lab1/nbit_ALU.xst" -ofn "I:/Raiz/Desktop/Processor Pre Lab/lab1 aCTIVITY FINAL/lab1/nbit_ALU.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc6slx45-fgg484-3 "nbit_ALU.ngc" nbit_ALU.ngd  
+map -intstyle ise -p xc6slx45-fgg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o nbit_ALU_map.ncd nbit_ALU.ngd nbit_ALU.pcf 
+par -w -intstyle ise -ol high -mt off nbit_ALU_map.ncd nbit_ALU.ncd nbit_ALU.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml nbit_ALU.twx nbit_ALU.ncd -o nbit_ALU.twr nbit_ALU.pcf 
+xst -intstyle ise -ifn "I:/Raiz/Desktop/Processor Pre Lab/lab1 aCTIVITY FINAL/lab1/nbit_ALU.xst" -ofn "I:/Raiz/Desktop/Processor Pre Lab/lab1 aCTIVITY FINAL/lab1/nbit_ALU.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc6slx45-fgg484-3 "nbit_ALU.ngc" nbit_ALU.ngd  
+map -intstyle ise -p xc6slx45-fgg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o nbit_ALU_map.ncd nbit_ALU.ngd nbit_ALU.pcf 
+par -w -intstyle ise -ol high -mt off nbit_ALU_map.ncd nbit_ALU.ncd nbit_ALU.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml nbit_ALU.twx nbit_ALU.ncd -o nbit_ALU.twr nbit_ALU.pcf 
